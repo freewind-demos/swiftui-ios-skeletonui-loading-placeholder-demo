@@ -27,3 +27,11 @@ targets:
         CODE_SIGN_STYLE: Automatic
     dependencies:
       - package: SkeletonUI
+    productName: SwiftUIiOSSkeletonUILoadingPlaceholderDemo
+schemes:
+  SwiftUIiOSSkeletonUILoadingPlaceholderDemo:
+    build:
+      targets:
+        SwiftUIiOSSkeletonUILoadingPlaceholderDemo: all
+    run:
+      config: Debug
